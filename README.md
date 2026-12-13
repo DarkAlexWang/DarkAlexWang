@@ -26,27 +26,32 @@ I build inspection systems that find nanometer-scale defects on photolithography
 
 ## Start Here
 
-- 🔍 **[D2DInspection](https://github.com/DarkAlexWang/D2DInspection)** — die-to-die inspection algorithm & pipeline (C++)
-- 🧠 **[ml_classifier](https://github.com/DarkAlexWang/ml_classifier)** — ML-based defect classification for mask inspection
-- 🖥️ **[inspection-sim](https://github.com/DarkAlexWang/inspection-sim)** — interactive demo of an optical inspection tool's architecture & algorithms
+- 🎭 **[masklayout](https://github.com/DarkAlexWang/masklayout)** — mask layout processing for post-OPC synthetic patterns
 - 🏮 **[ai_couplet](https://github.com/DarkAlexWang/ai_couplet)** — machine-learned Chinese couplets （对对联）
+- 📊 **[StatsBoard](https://github.com/DarkAlexWang/StatsBoard)** — NBA stats dashboard (React + D3 + Ant Design)
 - 📝 **[leetcode](https://github.com/DarkAlexWang/leetcode)** — my problem-solving journey, recorded
 - 🌐 **[Blog](https://darkalexwang.github.io)** — notes on engineering and tools
+
+### 🔒 Selected work (private)
+
+- 🔍 **D2DInspection** — die-to-die inspection algorithm & pipeline (C++)
+- 🧠 **ml_classifier** — ML-based defect classification for mask inspection
+- 🖥️ **inspection-sim** — interactive demo of an optical inspection tool's architecture & algorithms
 
 > 🔨 **Now building:** an ESP32-S3 BLE bridge that makes my wired Meta75 keyboard wireless — USB host in, BLE HID out, keyboard untouched. *(private while it takes shape)*
 
 ## 🔬 Inspection & Metrology
 
-- **[D2DInspection](https://github.com/DarkAlexWang/D2DInspection)** — die-to-die inspection algorithm and pipeline
-- **[DIMA](https://github.com/DarkAlexWang/DIMA)** — defect inspection & measurement algorithms
+- 🔒 **D2DInspection** — die-to-die inspection algorithm and pipeline *(private)*
+- 🔒 **DIMA** — defect inspection & measurement algorithms *(private)*
 - **[masklayout](https://github.com/DarkAlexWang/masklayout)** — mask layout processing for post-OPC synthetic patterns
-- **[metro_modeling](https://github.com/DarkAlexWang/metro_modeling)** — metrology sensitivity & modeling
-- **[TPTCalculation](https://github.com/DarkAlexWang/TPTCalculation)** — SBI / MBI throughput calculation
-- **[inspection-sim](https://github.com/DarkAlexWang/inspection-sim)** — optical inspection architecture & algorithm demo
+- 🔒 **metro_modeling** — metrology sensitivity & modeling *(private)*
+- 🔒 **TPTCalculation** — SBI / MBI throughput calculation *(private)*
+- 🔒 **inspection-sim** — optical inspection architecture & algorithm demo *(private)*
 
 ## 🤖 ML & AI
 
-- **[ml_classifier](https://github.com/DarkAlexWang/ml_classifier)** — ML defect classification
+- 🔒 **ml_classifier** — ML defect classification *(private)*
 - **[ai_couplet](https://github.com/DarkAlexWang/ai_couplet)** — ML-trained Chinese couplets
 - **[prompt-engineering](https://github.com/DarkAlexWang/prompt-engineering)** — learning prompt engineering from scratch
 - **[XCS224N](https://github.com/DarkAlexWang/XCS224N)** — NLP with deep learning assignments
@@ -61,7 +66,7 @@ I build inspection systems that find nanometer-scale defects on photolithography
 ## 📚 Learning Log
 
 - **[leetcode](https://github.com/DarkAlexWang/leetcode)** — LeetCode solutions & notes
-- **[PythonCodes](https://github.com/DarkAlexWang/PythonCodes)** — Python snippets worth keeping
+- 🔒 **PythonCodes** — Python snippets worth keeping *(private)*
 
 ## 📊 GitHub Stats
 
